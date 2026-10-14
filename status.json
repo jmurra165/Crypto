@@ -1,0 +1,21 @@
+{
+ "updated": 1797601463575,
+ "pages": 54,
+ "fetched": 5385,
+ "added": 97,
+ "codes": 107,
+ "priced": 54,
+ "skippedCap": 6,
+ "counts": {
+  "pending": 35,
+  "nodata": 585,
+  "ok": 6393,
+  "notrade": 2824
+ },
+ "first": 1786659304000,
+ "last": 1797564397000,
+ "errors": [
+  "422 https://query1.finance.yahoo.com/v8/finance/chart/OWL.AX?interval=5m&range=60d"
+ ],
+ "errorCount": 1
+}
