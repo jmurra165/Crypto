@@ -1,0 +1,21 @@
+{
+ "updated": 1798209529763,
+ "pages": 52,
+ "fetched": 5156,
+ "added": 16,
+ "codes": 36,
+ "priced": 0,
+ "skippedCap": 6,
+ "counts": {
+  "pending": 19,
+  "notrade": 2916,
+  "ok": 6614,
+  "nodata": 607
+ },
+ "first": 1786659304000,
+ "last": 1798074460000,
+ "errors": [
+  "422 https://query1.finance.yahoo.com/v8/finance/chart/WMC.AX?interval=5m&range=60d"
+ ],
+ "errorCount": 1
+}
