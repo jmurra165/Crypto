@@ -1,0 +1,21 @@
+{
+ "updated": 1796399315135,
+ "pages": 53,
+ "fetched": 5294,
+ "added": 321,
+ "codes": 178,
+ "priced": 32,
+ "skippedCap": 106,
+ "counts": {
+  "pending": 27,
+  "notrade": 2539,
+  "ok": 5851,
+  "nodata": 538
+ },
+ "first": 1786659304000,
+ "last": 1796342067000,
+ "errors": [
+  "400 https://asx.api.markitdigital.com/asx-research/1.0/companies/TTT/header"
+ ],
+ "errorCount": 1
+}
