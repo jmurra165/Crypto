@@ -1,0 +1,19 @@
+{
+ "updated": 1798818181436,
+ "pages": 38,
+ "fetched": 3747,
+ "added": 16,
+ "codes": 18,
+ "priced": 1,
+ "skippedCap": 5,
+ "counts": {
+  "pending": 11,
+  "notrade": 2933,
+  "ok": 6657,
+  "nodata": 629
+ },
+ "first": 1786659304000,
+ "last": 1798683904000,
+ "errors": [],
+ "errorCount": 0
+}
